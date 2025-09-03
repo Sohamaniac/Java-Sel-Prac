@@ -1,0 +1,8 @@
+com\tjxself\config\ConfigReader.class
+com\tjxself\utils\BaseTestClass.class
+com\tjxself\pages\CartPage.class
+com\tjxself\pages\HomePage.class
+com\tjxself\pages\ProductDetailPage.class
+com\tjxself\pages\CheckoutPage.class
+com\tjxself\utils\TestContext.class
+com\tjxself\pages\SearchResultsPage.class
